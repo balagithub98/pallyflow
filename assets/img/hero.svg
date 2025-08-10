@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img">
+  <rect width="640" height="400" fill="#0f1217"/>
+  <g fill="none" stroke="#1d232d"><rect x="40" y="40" width="560" height="320" rx="16"/></g>
+  <g stroke="#56b7ff"><path d="M80 260c60-60 120-60 180 0s120 60 180 0 120-60 120 0" fill="none" stroke-width="3"/></g>
+  <g stroke="#8bd979"><path d="M80 300c60-60 120-60 180 0s120 60 180 0 120-60 120 0" fill="none" stroke-width="3"/></g>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#e7ecf3" font-family="Inter, Arial" font-size="28">Global Trade • Pulses • Seeds</text>
+</svg>
